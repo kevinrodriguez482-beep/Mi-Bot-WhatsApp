@@ -1,0 +1,50 @@
+# Variables de entorno para WhatsApp Bot - Eliminador de Precios con Grupos
+
+# === CREDENCIALES DE WHATSAPP BUSINESS API ===
+# Obtener en: https://developers.facebook.com/apps
+
+PHONE_NUMBER_ID="123456789012345"
+BUSINESS_ACCOUNT_ID="123456789012345"
+ACCESS_TOKEN="EAABs..."
+WEBHOOK_VERIFY_TOKEN="mi_token_secreto_123"
+
+# === SELECCIONAR GRUPOS ===
+
+# 🎯 ID DEL GRUPO DE ORIGEN (de donde recibir fotos)
+# Formato: XXXX-YYYY (obten desde WhatsApp Web)
+# Ej: 5569123456789-1234567890
+GRUPO_ORIGEN=""
+
+# 📤 ID DEL GRUPO DESTINO (a donde reenviar fotos)
+# Formato: XXXX-YYYY
+# Ej: 5569123456789-1234567891
+GRUPO_DESTINO=""
+
+# 📱 O USA UN NÚMERO INDIVIDUAL (si no quieres grupo destino)
+# Formato: código país + número (SIN espacios ni +)
+# Ej: 56912345678
+DESTINATION_PHONE=""
+
+# === CONFIGURACIÓN DEL BOT ===
+
+PORT=5000
+ENVIRONMENT=production
+
+# === ELIMINACIÓN DE PRECIOS ===
+
+# Rango de precios a ELIMINAR de las imágenes
+MIN_PRICE=1000
+MAX_PRICE=200000
+
+# Método de eliminación
+# Opciones: blur, pixelate, black, inpaint
+REMOVAL_METHOD=blur
+
+# Fuerza del desenfoque (1-99)
+BLUR_STRENGTH=25
+
+# Tamaño del pixel (si usas pixelate)
+PIXELATE_SIZE=15
+
+# Límite de fotos por minuto
+MAX_PHOTOS_PER_MINUTE=10
